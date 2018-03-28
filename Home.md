@@ -12,7 +12,12 @@ Mathematical Algo tips:
        and if Remainder is not zero then do the division between Divisor and Reminder.
      3.Through Subtraction
 
-         
+### Simplifying the fraction:
+            12/30 = divide numerator and denominator with GCD to get the most simplified fraction.
+             GCD of 12 and 30 is 6. If you divide 12/6 = 2, 30/6=5 so most simplified ratio for 12/30 = 2/5
+                       
+
+        
  
 
    
