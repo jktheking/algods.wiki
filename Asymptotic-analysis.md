@@ -1,6 +1,7 @@
 Analysis of loop:
 ## Case 1: loop variables is divided / multiplied by a constant amount
 `//here c represents constant value`
+
 `for (int i = 1; i <=n; i=i*c) {`
        
  `}`
@@ -34,23 +35,23 @@ now taking log of base c both side
 
   x=logn   [discard the constant 1]
 
-Thus, loop will iterate logn times.
+_**Thus, loop will iterate logn times.**_
 
 ## Case 2: loop variables is reduced / increased exponentially by a constant amount.
  
-//here c represents constant value
+`//here c represents constant value`
 
-   for (int i = 2; i <=n; i = pow(i, c)) { 
+   `for (int i = 2; i <=n; i = pow(i, c)) { `
      
-   }
+   `}`
   
  
-//Here nRootFun(i) represents root function like squrt, cube or likewise
+`//Here nRootFun(i) represents root function like squrt, cube or likewise`
 
 
-   for (int i = n; i > 0; i = nRootFun(i)) { 
+   `for (int i = n; i > 0; i = nRootFun(i)) { `
   
-   }
+   `}`
 
 ### Detailed time complexity analysis for loop variable i=i^c 
 
@@ -84,6 +85,6 @@ now taking log of base c both side
 
   x= loglogn  [discard the constant 1]
 
-Thus, loop will iterate loglogn times.
+_**Thus, loop will iterate loglogn times.**_
  
 
